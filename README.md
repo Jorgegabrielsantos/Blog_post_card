@@ -12,7 +12,7 @@ The goal is to practice component-based design and modern styling using only bas
 ---
 
 ## 🔗 Live Demo
-👉 [Click here to view the project](https://jorgegabrielsantos.github.io/blog_post_card/)
+👉 [Click here to view the project](https://jorgegabrielsantos.github.io/Blog_post_card/)
 
 ---
 
